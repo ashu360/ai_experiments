@@ -1,3 +1,5 @@
+mod greeting;
+
 fn main() {
-    println!("Hello, world!");
+    greeting::print_message();
 }
